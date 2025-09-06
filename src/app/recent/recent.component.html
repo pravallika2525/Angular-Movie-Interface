@@ -1,0 +1,13 @@
+
+<h1 class="heading">RECENT MOVIES</h1>
+<div class="row row-cols-1 row-cols-md-6 ">
+  <div class="col" *ngFor="let movie of recent">
+    <div class="card">
+      <div class="product-image text-center">
+       <img class="product-imags" src="{{movie.image}}">
+        <h1 class="product-title">{{ movie.moviename }}</h1>
+        <p class="product-price">{{ movie.year }}</p>
+      </div>
+    </div>
+  </div>
+</div>
